@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  padding: 40px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  display: contents;
+  gap: 30px;
+}
+
+.card {
+  background: #f3f3f3;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #2563eb;
+}
+
+.info p {
+  margin: 10px 0;
+}
+
+.info span {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.edu-item {
+  border-left: 4px solid #22c55e;
+  padding-left: 15px;
+  margin-bottom: 15px;
+}
+
+.edu-item p {
+  margin: 4px 0;
+}
+
+.edu-item small {
+  color: #6b7280;
+}
